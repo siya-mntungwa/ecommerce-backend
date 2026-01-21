@@ -155,3 +155,4 @@ C:\Users\User\Desktop\E-Commerce\MyEcommerceAPI\obj\Any CPU\Debug\net9.0\MyEcomm
 C:\Users\User\Desktop\E-Commerce\MyEcommerceAPI\obj\Any CPU\Debug\net9.0\MyEcommerceAPI.genruntimeconfig.cache
 C:\Users\User\Desktop\E-Commerce\MyEcommerceAPI\obj\Any CPU\Debug\net9.0\ref\MyEcommerceAPI.dll
 C:\Users\User\Desktop\E-Commerce\MyEcommerceAPI\bin\Any CPU\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\User\Desktop\E-Commerce\MyEcommerceAPI\obj\Any CPU\Debug\net9.0\MyEcommerceAPI.sourcelink.json
